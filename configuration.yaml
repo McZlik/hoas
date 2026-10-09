@@ -1,24 +1,9 @@
 default_config:
 
-# Basic Home Assistant Configuration
-http:
-  use_x_forwarded_for: true
-  trusted_proxies:
-    - 10.0.0.0/8
-    - 172.16.0.0/12
-    - 192.168.0.0/16
-
 # Add this to your Home Assistant configuration.yaml
 # Location: /config/configuration.yaml inside the home-assistant pod
 
 influxdb:
-  api_version: 2
-  ssl: false
-  host: influxdb-influxdb2.influxdb 
-  port: 80
-  token: !secret influxdb_token
-  organization: homeassistant
-  bucket: homeassistant
   tags:
     source: homeassistant
   tags_attributes:
