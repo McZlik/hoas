@@ -54,8 +54,14 @@ homeassistant:
   packages: !include_dir_named packages
 
 lovelace:
-  mode: yaml
+  resource_mode: yaml
   dashboards:
+    lovelace:
+      mode: yaml
+      title: Overview
+      icon: mdi:home
+      show_in_sidebar: true
+      filename: ui-lovelace.yaml
     desktop-dashboard:
       mode: yaml
       title: Desktop
