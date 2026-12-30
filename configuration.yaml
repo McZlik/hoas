@@ -75,19 +75,19 @@ lovelace:
       show_in_sidebar: true
       filename: example/smartmeter-dash2.yaml
   resources:
-    - url: /hacsfiles/advanced-camera-card/advanced-camera-card.js
+    - url: /local/community/advanced-camera-card/advanced-camera-card.js
       type: module
-    - url: /hacsfiles/apexcharts-card/apexcharts-card.js
+    - url: /local/community/apexcharts-card/apexcharts-card.js
       type: module
-    - url: /hacsfiles/button-card/button-card.js
+    - url: /local/community/button-card/button-card.js
       type: module
-    - url: /hacsfiles/kiosk-mode/kiosk-mode.js
+    - url: /local/community/kiosk-mode/kiosk-mode.js
       type: module
-    - url: /hacsfiles/lovelace-card-mod/card-mod.js
+    - url: /local/community/lovelace-card-mod/card-mod.js
       type: module
-    - url: /hacsfiles/lovelace-mushroom/mushroom.js
+    - url: /local/community/lovelace-mushroom/mushroom.js
       type: module
-    - url: /hacsfiles/mini-graph-card/mini-graph-card-bundle.js
+    - url: /local/community/mini-graph-card/mini-graph-card-bundle.js
       type: module
-    - url: /hacsfiles/modern-circular-gauge/modern-circular-gauge.js
+    - url: /local/community/modern-circular-gauge/modern-circular-gauge.js
       type: module
